@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Covered vertices do not count as exceptional.",
+      "clause": "subcube-15",
+      "conclusion": "Both properties hold together with probability at least one half.",
+      "definitions": "Degrees are counted among uncovered vertices only.",
+      "dependencies": "Uses finite sums of weights and counts of neighbours.",
+      "hypotheses": "The packing is chosen with the weights at the largest activity.",
+      "nonvacuity": "Every packing has positive weight at this activity.",
+      "quantifiers": "One constant serves all large dimensions.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "452ef74daf6879df36a55addf03478a917f893a41fc430f21b5c3da0b3f0cf71",
+  "repository": "lean4human/L4H-20261216-083419-7DC4-GKWResidualCubeDegrees",
+  "reviewer_operation": "site-review-9CnqGXBQ7Ogvg-GxClAK5SEdVUKjIHzXut0m7uDMG-U",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The lemma says that a random packing has two properties at once with probability at least one half. The target divides the weight of the good packings by the total weight. Good means that the number of squares and all but few degrees in the uncovered graph are close to the printed values.",
+  "source_digest": "ce10bc3c83c9197143023fede83bb2c963b81bcae1608bdc5a5b9ef48ed54a88",
+  "target_id": "proposition"
+}
