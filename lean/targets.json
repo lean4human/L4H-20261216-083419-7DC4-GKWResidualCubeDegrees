@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "57406b5c5f7db15d608aec4d3586ba262e28c5a68a30af44b681e19bca616854",
-      "source": {
-        "revision": "a6a6a53ca9a0fb939678b1debf458311375601c2",
-        "path": "README.md",
-        "sha256": "ce10bc3c83c9197143023fede83bb2c963b81bcae1608bdc5a5b9ef48ed54a88",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 13, Lemma 4.4",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "For all large $d$ a packing $B$ at $t=c$ has probability at least $1/2$ of satisfying both $||B|-\\alpha n|\\le n\\rho$ and $|\\deg_H(v)-pd|\\le d\\rho$ for all but at most $Cn\\rho$ vertices of the induced graph $H$ on uncovered vertices, for an absolute $C$.",
@@ -37,7 +23,45 @@
           "title": "正方形填充后的典型剩余度数",
           "value": "该结论允许估算未覆盖顶点上的匹配数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Vertices in the packing do not enter the degree estimate.",
+        "correspondence": {
+          "conclusion": "For all large $d$ a packing $B$ at $t=c$ has probability at least $1/2$ of satisfying both $||B|-\\alpha n|\\le n\\rho$ and $|\\deg_H(v)-pd|\\le d\\rho$ for all but at most $Cn\\rho$ vertices of the induced graph $H$ on uncovered vertices, for an absolute $C$.",
+          "correspondence": "Weight divided by total weight is probability. The exceptional set counts only vertices in the complement of the union.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$. $\\rho=(\\log d/d)^{1/3}$.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$. $\\rho=(\\log d/d)^{1/3}$.",
+          "reviewer": "site-review-9CnqGXBQ7Ogvg-GxClAK5SEdVUKjIHzXut0m7uDMG-U",
+          "scope": "p. 13, Lemma 4.4",
+          "source_statement": "Lemma 4.4 . There exists an absolute constant C_{0}>0 such that, for all sufficiently large d , a square packing B sampled according to \\mathbb{P}_{c} satisfies the following properties with probability at least 1/2 . Writing H=Q_{d}-V(B) , we have \\bigl||B|-\\alpha n\\bigr|\\leq n\\rho_{d}, and all but at most C_{0}n\\rho_{d} vertices v\\in V(H) satisfy |\\deg_{H}(v)-pd|\\leq d\\rho_{d}."
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$. $\\rho=(\\log d/d)^{1/3}$.",
+        "evidence": {
+          "audit_sha256": "953a64d404971daf6ce805bc91ce4e52486ac1a75241e9d46bb6493e4ab27572",
+          "owner_pull_request": 1,
+          "proposal_sha256": "452ef74daf6879df36a55addf03478a917f893a41fc430f21b5c3da0b3f0cf71"
+        },
+        "nonvacuity": "Every finite packing has positive weight at this activity.",
+        "preparer": "site-publication-a6a6a53ca9a0fb939678b1debf458311375601c2",
+        "reviewer": "site-review-9CnqGXBQ7Ogvg-GxClAK5SEdVUKjIHzXut0m7uDMG-U",
+        "source_sha256": "ce10bc3c83c9197143023fede83bb2c963b81bcae1608bdc5a5b9ef48ed54a88",
+        "target_digest": "57406b5c5f7db15d608aec4d3586ba262e28c5a68a30af44b681e19bca616854"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 13, Lemma 4.4",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "a6a6a53ca9a0fb939678b1debf458311375601c2",
+        "sha256": "ce10bc3c83c9197143023fede83bb2c963b81bcae1608bdc5a5b9ef48ed54a88"
+      },
+      "state": "ready",
+      "target_digest": "57406b5c5f7db15d608aec4d3586ba262e28c5a68a30af44b681e19bca616854"
     }
   }
 }
