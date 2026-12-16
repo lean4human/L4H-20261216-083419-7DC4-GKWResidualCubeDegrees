@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DC4-GKWResidualCubeDegrees",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "57406b5c5f7db15d608aec4d3586ba262e28c5a68a30af44b681e19bca616854",
+      "source": {
+        "revision": "a6a6a53ca9a0fb939678b1debf458311375601c2",
+        "path": "README.md",
+        "sha256": "ce10bc3c83c9197143023fede83bb2c963b81bcae1608bdc5a5b9ef48ed54a88",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 13, Lemma 4.4",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all large $d$ a packing $B$ at $t=c$ has probability at least $1/2$ of satisfying both $||B|-\\alpha n|\\le n\\rho$ and $|\\deg_H(v)-pd|\\le d\\rho$ for all but at most $Cn\\rho$ vertices of the induced graph $H$ on uncovered vertices, for an absolute $C$.",
+          "title": "Typical residual degrees after square packing",
+          "value": "This enables a matching estimate on uncovered vertices."
+        },
+        "zh": {
+          "statement": "充分大的 $d$ 下，在 $t=c$ 时抽取的填充 $B$ 至少以 $1/2$ 的概率同时满足 $||B|-\\alpha n|\\le n\\rho$ 和以下条件。未覆盖顶点的诱导图 $H$ 中至多有 $Cn\\rho$ 个顶点不满足 $|\\deg_H(v)-pd|\\le d\\rho$，其中 $C$ 为绝对常数。",
+          "title": "正方形填充后的典型剩余度数",
+          "value": "该结论允许估算未覆盖顶点上的匹配数。"
+        }
+      }
+    }
+  }
 }
